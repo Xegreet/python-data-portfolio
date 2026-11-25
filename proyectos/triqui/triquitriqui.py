@@ -19,8 +19,19 @@ while jugadas < jugadas_totales and not partida_ganada:
     print(f"JUGADOR {jugador}: ingrese fila y columna para jugar")
     jugada = input("fila columna: ").split()
 
-    fila_jugada = int(jugada[0])
-    columna_jugada = int(jugada[1])
+    if len(jugada) != 2:
+        print("Ingrese dos números: fila y columna.")
+        continue
+
+    try:
+        fila_jugada, columna_jugada = map(int, jugada)
+    except ValueError:
+        print("La fila y la columna deben ser números.")
+        continue
+
+    if not (0 <= fila_jugada < filas and 0 <= columna_jugada < columnas):
+        print(f"Los valores deben estar entre 0 y {filas - 1}.")
+        continue
 
     if tablero[fila_jugada][columna_jugada] == "-":
         tablero[fila_jugada][columna_jugada] = jugador

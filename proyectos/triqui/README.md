@@ -1,29 +1,25 @@
-# Triqui en Python
+# Triqui (Tic-Tac-Toe) in Python
 
-Primer proyecto del Mes 1 del portafolio. Es un juego de triqui para dos jugadores en la terminal.
+A simple two-player Tic-Tac-Toe game that runs in the terminal. Players take turns entering a row and column until someone wins or the board is full.
 
-## Qué practiqué
+## Requirements
 
-- Variables y listas bidimensionales.
-- Ciclos `for` y `while`.
-- Condicionales.
-- Entrada de datos con `input()`.
-- Validación de casillas ocupadas.
-- Comprobación de filas, columnas y diagonales.
+- Python 3
+- No third-party packages
 
-## Cómo ejecutarlo
+## Run
 
-Desde esta carpeta ejecuta:
+From this directory, run:
 
 ```bash
 python triquitriqui.py
 ```
 
-Cada jugador debe ingresar la fila y la columna separadas por un espacio. Los valores válidos van de `0` a `2`.
+At each turn, enter the row and column as two numbers from `0` to `2`, for example `1 2`. The game checks that the move is in range and that the selected cell is empty.
 
-## Próximas mejoras
+## Concepts practiced
 
-- Validar entradas incorrectas sin cerrar el programa.
-- Separar la lógica en funciones.
-- Mostrar el tablero con un formato más amigable.
-- Agregar pruebas automáticas.
+- Lists and nested lists
+- Loops and conditionals
+- Reading and validating terminal input
+- Checking rows, columns, and diagonals for a win
