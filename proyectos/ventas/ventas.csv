@@ -1,0 +1,10 @@
+pedido,canal,estado,importe_cop
+001,Web,Entregado,12000
+002,Local,Entregado,8500
+003, web , entregado ,15000
+003,Web,Entregado,15000
+004,Local,Cancelado,17000
+005,Web,Entregado,
+006,Web,Entregado,-3000
+007,Local,Entregado,pendiente
+008,Local,Pendiente,24000
