@@ -1,12 +1,29 @@
 # Python data portfolio
 
+## Can matching totals hide unpaid orders?
+
+**Four exceptions in a balanced daily report.** In this fictional shop, both orders and payments total COP 39,500. An order-level comparison reveals a partial payment, an overpayment, an unpaid order and a payment with no matching order.
+
+[**Explore the reconciliation project**](proyectos/conciliacion/README.md) · [Run the Spanish walkthrough in Colab](https://colab.research.google.com/github/Xegreet/python-data-portfolio/blob/main/proyectos/conciliacion/practica.ipynb)
+
+| Start here | What to inspect |
+| --- | --- |
+| [pandas analysis](proyectos/conciliacion/analisis.py) | Group installments and preserve unmatched IDs with a full outer join. |
+| [Command-line automation](proyectos/conciliacion/__main__.py) | Turn two CSV exports into a repeatable JSON report. |
+| [FastAPI](proyectos/conciliacion/api.py) | Run the sample or submit a batch to a local endpoint. |
+| [14 reconciliation tests](proyectos/conciliacion/tests/test_conciliacion.py) | Check duplicates, empty inputs, failed exports and HTTP responses. |
+
+Use the [setup instructions](proyectos/conciliacion/README.md) for this project. The examples below work with the standard library alone.
+
+## Sales by channel
+
 **How much did the shop sell through each channel?** This small Python project turns a messy order export into a revenue report. It also accounts for the rows left out of the total.
 
 [Source](proyectos/ventas/reporte.py) · [Sample CSV](proyectos/ventas/ventas.csv) · [Tests](tests/test_reporte.py)
 
-## Run the example
+### Run the sales example
 
-From the repository root, use Python 3.10+ with the standard library. The sample is synthetic and works offline.
+For this sales report and the Triqui tests, use Python 3.10+ with the standard library from the repository root. The sample is synthetic and works offline.
 
 ```bash
 python proyectos/ventas/reporte.py
@@ -21,7 +38,7 @@ python -m unittest discover -s tests -v
 
 The web channel accounts for 76% of delivered revenue in this sample. Counting the repeated order `003` twice would inflate the total by COP 15,000. The six excluded rows include that duplicate, two undelivered orders, one missing amount and two invalid amounts.
 
-## Try another export
+### Try another sales export
 
 ```bash
 python proyectos/ventas/reporte.py orders.csv
